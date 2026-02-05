@@ -1,0 +1,28 @@
+{
+  "name": "intro-to-backend12",
+  "version": "1.0.0",
+  "description": "tutorial to backend\\",
+  "homepage": "https://github.com/Cornel102/intro-to-backend12#readme",
+  "bugs": {
+    "url": "https://github.com/Cornel102/intro-to-backend12/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cornel102/intro-to-backend12.git"
+  },
+  "license": "ISC",
+  "author": "cornelius",
+  "type": "module",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.5",
+    "nodemon": "^3.1.11"
+  }
+}
