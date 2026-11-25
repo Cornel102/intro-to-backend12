@@ -1,1 +1,1 @@
-this project is for intr to backend
+this project is for intro to backend
